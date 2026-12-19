@@ -1,15 +1,14 @@
 import os
 
-ENTRY = """MIDNIGHT CHILI-PEANUT NOODLES - serves 1, 10 min, one pot
-Need: 100g noodles (any); 2 tbsp peanut butter; 1 tbsp soy; 2 tsp vinegar/lime; 2 tsp chili crisp; 1 tsp sugar; 1 grated garlic clove; optional egg + frozen peas.
-Ratio (tsp): 6 peanut : 3 soy : 2 acid : 2 chili : 1 sweet.
-1. Whisk all but noodles/egg/peas in your eating bowl. Stiff is right.
-2. Boil noodles in salted water, packet time minus 1 min; peas last minute, egg in shell last 6 if using.
-3. Save 120ml noodle water, drain. Whisk 60ml into sauce till glossy like cream; more 1 tbsp at a time if clumpy.
-4. Toss noodles 30 seconds till every strand shines; rest 1 min so sauce clings, not pools.
-5. Halve peeled egg on top; extra chili crisp for heat.
-Pro tip: hot starchy water emulsifies; cold splits it grainy. Too salty? +1 tsp vinegar, +1/2 tsp sugar, never more peanut butter.
-Swaps: chili flakes 1 tsp in 1 tbsp hot oil; tahini 1:1 for peanut butter (+1/2 tsp sugar).
+ENTRY = """MIDNIGHT CHILI-PEANUT NOODLES - 1 bowl, 11 min, 1 pot
+Need: 100g noodles, 80g frozen peas, 1 egg, 1 tbsp crushed peanuts.
+Sauce: 2 tbsp peanut butter, 1 tbsp soy, 2 tsp vinegar/lime, 2 tsp chili crisp, 1 tsp sugar, 1 garlic clove, grated. Ratio (tsp) 6:3:2:2:1.
+1. Boil 750ml water + 1 tsp salt. Egg 6.5 min, lift to cold water; keep boiling. Whisk sauce in eating bowl meanwhile; stiff is right.
+2. Noodles for packet time minus 1 min; peas for last 60 seconds.
+3. Save 120ml water, drain. Whisk 60ml hot water into sauce till glossy like cream; more by tbsp if thick. This blooms the garlic.
+4. Toss 30 sec, rest 1 min: sauce clings, not pools. Halve peeled jammy egg on top; scatter peanuts.
+Pro tip: hot starchy water emulsifies; cold splits grainy. Too salty? +1 tsp acid, +1/2 tsp sugar, never more peanut butter.
+Swap: no chili crisp? 1 tsp flakes in 1 tbsp oil, microwave 30 seconds.
 """
 
 os.makedirs("/output", exist_ok=True)
